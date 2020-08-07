@@ -1,0 +1,1 @@
+On this page, we will maintain the requirements in textual format. This will help to understand how the architecture and design have been chosen to start with.
