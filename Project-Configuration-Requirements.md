@@ -1,4 +1,3 @@
-# Project Configuration Requirements
 This page explains all the requirements about the project configuration requirement.
 
 ## Confusion Buster
